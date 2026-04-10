@@ -1,0 +1,144 @@
+
+
+
+:root{
+    --cor1: hsl(225, 100%, 98%);
+    --cor2: hsl(225, 100%, 94%);
+    --cor3: hsl(224, 23%, 55%);
+    --cor3link: hsl(225, 22%, 43%);
+    --cor4: hsl(245, 75%, 52%);
+    --cor4link: hsl(245, 75%, 43%);
+    --cor5: hsl(223, 47%, 23%);
+
+    --fonte-principal: 'Red Hat Display';
+}
+
+body{
+    background-image: url(images/pattern-background-desktop.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: var(--cor2);
+}
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    height: 100vh;
+}
+.content{
+    background-color: white;
+    box-shadow: hsla(224, 23%, 55%, 0.268) 0px 10px 15px;
+    border-radius: 15px;
+    width: 350px;
+    height: 535px;
+}
+.content img{
+    width: 350px;
+    border-radius: 15px 15px 0px 0px;
+    display: block;
+    margin: auto;
+}
+.content h1{
+    color: var(--cor5);
+    font-family: var(--fonte-principal);
+    text-align: center;
+    font-size: 20px;
+    padding-top: 20px;
+    font-weight: 900;
+}
+
+.content p{
+    color: var(--cor3);
+    font-family: var(--fonte-principal);
+    text-align: center;
+    font-weight: 400;
+    font-size: 13px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.box-annual-plan{
+    background-color: var(--cor1);
+    margin: auto;
+    border-radius: 10px;
+    width: 260px;
+    padding: 8px;
+}
+.annual-plan img{
+    width: 35px;
+    margin-left: 10px;
+}
+.annual-plan{
+    display: flex;
+    font-family: var(--fonte-principal);
+}
+
+.annual-plan-content{
+   margin-right: 25px;
+}
+.annual-plan-content h2{
+    color: var(--cor5);
+    font-weight: 900;
+    font-size: 12px;
+    
+}
+.annual-plan-content p{
+    font-size: 12px;
+    color: var(--cor3);
+    margin-left: -50px;
+    margin-top: -5px;
+}
+.change-annual-plan{
+    font-size: 12px;
+    font-weight: 700;
+    padding-top: 20px;
+    padding-right: 15px;
+}
+.change-annual-plan a:visited{
+    text-decoration: none;
+    color: var(--cor4);
+}
+.box-proceed-to-payment{
+    background-color: var(--cor4);
+    margin: auto;
+    box-shadow: hsla(245, 75%, 52%, 0.181) 0px 15px 15px;
+    border-radius: 8px;
+    width: 275px;
+    margin-top: 25px;
+}
+.proceed-to-payment-content{
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--fonte-principal);
+    border-radius: 8px;
+    padding: 12px;
+    display: block;
+    text-align: center;
+}
+.proceed-to-payment-content:link{
+    text-decoration: none;
+}
+.proceed-to-payment-content:hover{
+    background-color: var(--cor4link);
+}
+
+.cancel-order{
+    color: var(--cor3);
+    font-size: 12px;
+    font-weight: 900;
+    margin-top: 20px;
+    font-family: var(--fonte-principal);
+    display: block;
+    text-align: center;
+    padding: 5px;
+    margin-left: 130px;
+    margin-right: 130px;
+}
+.cancel-order:link{
+    text-decoration: none;
+}
+.cancel-order:hover{
+    color: var(--cor3link);
+}
